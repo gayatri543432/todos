@@ -87,7 +87,7 @@ function onsubmitTodo(ele){
     let new_todo={
         title:titleControl.value,
         userId:userIdControl.value,
-        completed:completedControl.value
+        completed:completedControl.value==='true'
     }
 
     makeApiCall('POST',POST_URL,new_todo,onCreateTodo,snackBar)
@@ -165,7 +165,7 @@ function onUpdateTodo(){
     let UPDATE_TODO={
         title:titleControl.value,
         userId:userIdControl.value,
-        completed:completedControl.value,
+        completed:completedControl.value === 'true',
         id:UPDATE_ID
     }
 
